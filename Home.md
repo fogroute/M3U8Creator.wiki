@@ -28,6 +28,7 @@ Androidで外部SDカードを扱う方法がOSバージョンで異なり、追
 1. 長押しタップ機能の表示
 1. ファイルの存在確認
 1. 非推奨要素の置き換え
+1. 快速モードでの高速移動
 
 # 出典
 
@@ -38,3 +39,10 @@ Androidで外部SDカードを扱う方法がOSバージョンで異なり、追
 - TabLayout https://qiita.com/PiyoMoasa/items/a0282483831b5993da02
 
 - Intent https://developer.android.com/guide/topics/providers/document-provider?hl=ja
+
+# 寿命
+
+1. [DATA要素は将来廃止](https://developer.android.com/reference/android/provider/MediaStore.MediaColumns#DATA)される。 非推奨要素の置き換えは不可能かもしれない。
+1. [プレイリストの将来を示唆する更新](https://www.sony.jp/walkman/info2/20200528.html)があった。
+1. プレイリスト編集機能がW.ミュージックに追加されたら本アプリは役目を終える。
+
